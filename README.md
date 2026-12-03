@@ -42,3 +42,4 @@ answers are not streamed; the ticket model learned from generated text.
 ## Daily lab
 `python -m scripts.lab start 8` removes the files of Day 8 so you can rebuild them.
 Then `check 8`, `compare 8` and `restore 8`.
+=======
